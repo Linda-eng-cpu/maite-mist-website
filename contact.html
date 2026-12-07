@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | MaiteMist</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo"><img src="images/logo.jpeg" alt="MaiteMist Scented Candles" /><span class="brand-name">MAITEMIST</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="explore.html">Explore</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html" class="active">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="section">
+    <div class="section-header">
+      <h2>Get in Touch</h2>
+      <p>Questions about a scent, delivery, or custom gift favors? Send us a message.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-details">
+        <h3>MaiteMist Studio</h3>
+        <p><strong>WhatsApp Orders:</strong> 0767374295</p>
+        <p><strong>Email:</strong> hello@mmaitemist.co.za</p>
+        <p><strong>Location:</strong> Gauteng, South Africa (Nationwide Courier Available)</p>
+        <p><strong>Custom Events:</strong> We create personalized premium handcrafted candle favors for weddings, bridal showers, and corporate gifting.</p>
+      </div>
+
+      <form class="contact-form" id="contactForm">
+        <div class="form-group">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" placeholder="Enter your full name" required />
+        </div>
+        <div class="form-group">
+          <label for="email">Email or Phone Number</label>
+          <input type="text" id="email" placeholder="maitemist@gmail.com or 0767374295" required />
+        </div>
+        <div class="form-group">
+          <label for="inquiryType">Inquiry Type</label>
+          <select id="inquiryType">
+            <option value="Single Order">Single Candle Order</option>
+            <option value="Gift Set">Gift Box Inquiry</option>
+            <option value="Bulk / Event">Bulk / Event Favors</option>
+            <option value="General">General Question</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" rows="4" placeholder="Tell us which scents or quantities you are looking for..." required></textarea>
+        </div>
+        <button type="submit" class="btn">Send Message</button>
+        <p id="formFeedback" style="margin-top: 1rem; color: var(--nude-deep); font-weight: 600;"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 MaiteMist Candles. Premium handcrafted with warmth.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

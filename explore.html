@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Explore Scents | MaiteMist</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo"><img src="images/logo.jpeg" alt="MaiteMist Scented Candles" /><span class="brand-name">MAITEMIST</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="explore.html" class="active">Explore</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="section">
+    <div class="section-header">
+      <h2>Explore Our Scents</h2>
+      <p>Filter our premium handcrafted collection by mood and order directly via WhatsApp.</p>
+    </div>
+
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">All Scents</button>
+      <button class="filter-btn" data-filter="floral">Floral & Fresh</button>
+      <button class="filter-btn" data-filter="warm">Warm & Sweet</button>
+      <button class="filter-btn" data-filter="fruity">Fruity & Rich</button>
+    </div>
+
+    <div class="candle-grid" id="exploreGrid"></div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 MaiteMist Candles. Premium handcrafted with warmth.</p>
+  </footer>
+
+  <script src="js/candles.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
